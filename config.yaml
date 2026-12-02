@@ -1,0 +1,31 @@
+
+db_path: food_monitor.db
+
+regions_filter: []            # например: [RU, KZ] — пусто = вся ЕАЭС
+severity_alert: 4             # порог срочного алерта (1..5)
+
+llm:
+  base_url: https://api.openai.com/v1   # или любой OpenAI-совместимый API
+  model: gpt-4o-mini
+  api_key_env: LLM_API_KEY              # имя секрета с ключом (можно оставить пустым)
+  temperature: 0.0
+
+alerts:
+  bot_token_env: ALERT_BOT_TOKEN        # имя секрета с токеном бота
+  chat_id: "796330464"                           # ваш chat_id (узнать: @userinfobot) или @канал
+  digest_hour_utc: 9                    # час суточного дайджеста (UTC)
+
+telegram:
+  # Публичные каналы читаются через веб-превью — api_id/api_hash НЕ нужны.
+  channels:
+    - "@rospotrebnadzor"
+    - "@milknewsru"
+    - "@agroinvestor"
+    # добавляйте свои — @список расширяется одной строкой
+
+sources:
+  rss:
+    - https://www.rospotrebnadzor.ru/region/rss/rss.php
+    - https://tass.ru/rss/v2.xml
+    - https://rssexport.rbc.ru/rbcnews/news/30/full.rss
+    # добавьте фиды fsvps.gov.ru, региональных управлений РПН, milknews.ru
