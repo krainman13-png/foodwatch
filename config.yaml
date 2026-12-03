@@ -5,9 +5,9 @@ regions_filter: []            # например: [RU, KZ] — пусто = вс
 severity_alert: 4             # порог срочного алерта (1..5)
 
 llm:
-  base_url: https://api.openai.com/v1   # или любой OpenAI-совместимый API
-  model: gpt-4o-mini
-  api_key_env: LLM_API_KEY              # имя секрета с ключом (можно оставить пустым)
+  base_url: https://api.vsegpt.ru/v1
+  model: openai/gpt-4o-mini
+  api_key_env: LLM_API_KEY
   temperature: 0.0
 
 alerts:
