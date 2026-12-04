@@ -1,5 +1,6 @@
-
 db_path: food_monitor.db
+
+poll_interval_min: 180       # пауза между циклами внутри запуска (мин)
 
 regions_filter: []            # например: [RU, KZ] — пусто = вся ЕАЭС
 severity_alert: 4             # порог срочного алерта (1..5)
@@ -12,7 +13,7 @@ llm:
 
 alerts:
   bot_token_env: ALERT_BOT_TOKEN        # имя секрета с токеном бота
-  chat_id: "796330464"                           # ваш chat_id (узнать: @userinfobot) или @канал
+  chat_id: "796330464"                  # ваш chat_id (узнать: @userinfobot) или @канал
   digest_hour_utc: 9                    # час суточного дайджеста (UTC)
 
 telegram:
