@@ -22,4 +22,5 @@ jobs:
         env:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          PYTHONUNBUFFERED: 1
         run: python -m foodwatch.main
