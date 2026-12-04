@@ -21,4 +21,5 @@ jobs:
       - name: Run FoodWatch agent
         env:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
         run: python -m foodwatch.main
