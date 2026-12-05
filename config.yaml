@@ -14,7 +14,7 @@ llm:
 alerts:
   bot_token_env: ALERT_BOT_TOKEN        # имя секрета с токеном бота
   chat_id: "796330464"                  # ваш chat_id (узнать: @userinfobot) или @канал
-  digest_hour_utc: 9                    # час суточного дайджеста (UTC)
+  digest_hour_utc: 4                    # час суточного дайджеста (UTC); 4 UTC = 07:00 Москвы
 
 telegram:
   # Публичные каналы читаются через веб-превью — api_id/api_hash НЕ нужны.
